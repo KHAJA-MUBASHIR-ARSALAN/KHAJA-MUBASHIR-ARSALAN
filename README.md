@@ -28,8 +28,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/nasir-hussain90" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nasir-hussain90" height="30" width="40" /></a>
-<a href="https://instagram.com/shahh.nasir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shahh.nasir" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/khaja-mubashir-arsalan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nasir-hussain90" height="30" width="40" /></a>
+<a href="https://instagram.com/km__arsalan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shahh.nasir" height="30" width="40" /></a>
 </p>
 <br>
 <h2>🚀 Data Science Tools</h2>
